@@ -1,0 +1,8 @@
+{
+    "club_name": "FitPulse Sport Club",
+    "basic_discount": 5.0,
+    "premium_discount": 10.0,
+    "expiring_threshold_days": 7,
+    "data_file": "sport_club_data.pkl",
+    "csv_file": "attendance_stats.csv"
+}
